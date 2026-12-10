@@ -23,7 +23,7 @@ jobs:
 
       - name: Restore dependencies
       # TODO 3 : La commande de restauration des dépendances
-        run: dotnet restore tests src/CompanyProjectsApi/CompanyProjectsApi.csproj
+        run: dotnet restore src/CompanyProjectsApi/CompanyProjectsApi.csproj
 
       - name: Run Tests
       # TODO 4 : La commande de lancement des tests
